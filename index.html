@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark/Light Mode with Local Storage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="brand">Theme Toggle Demo</h1>
+    <button
+      id="themeToggle"
+      class="theme-toggle"
+      type="button"
+      aria-label="Toggle dark and light mode"
+      aria-pressed="false"
+      title="Toggle theme"
+    >
+      <span class="toggle-track">
+        <span class="toggle-thumb"></span>
+      </span>
+      <span id="themeIcon" class="toggle-icon" aria-hidden="true">🌞</span>
+      <span id="themeLabel" class="toggle-text">Light</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Welcome</h2>
+      <p>
+        This page supports Light and Dark themes with persistent preference
+        using Local Storage.
+      </p>
+      <button class="action-btn" type="button">Primary Action</button>
+    </section>
+
+    <section class="card">
+      <h2>Features Included</h2>
+      <p>Theme variables, smooth transitions, system theme detection, and animated toggle.</p>
+      <button class="action-btn secondary" type="button">Secondary Action</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
